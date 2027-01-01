@@ -7,7 +7,7 @@
   <br>
   <br>
   <!-- Big Beautiful Button --> 
-  #njabulo jb bot
+    <h1>Njabulo-Jb WhatsApp Bot</h1>
   <a href="https://njabulo-ai.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/31115" alt="truelockmc%2Fstreambert | Trendshift" width="250" height="55"/></a>
 
   </a>
